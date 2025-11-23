@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lutaya Filipino Kitchen</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>Lutaya</h1>
+                <span>Filipino Kitchen</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#menu" class="nav-link">Order Food</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#cart" class="nav-link cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Authentic Filipino Food Delivered to You</h1>
+                <p class="hero-subtitle">Experience the taste of home with our traditional Filipino dishes, cooked with love and delivered fresh to you</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Order Now</a>
+                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                </div>
+                <div class="hero-features">
+                    <div class="feature">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Fast Delivery</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-utensils"></i>
+                        <span>Freshly Cooked</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-star"></i>
+                        <span>Family Recipes</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images\filipino.webp" alt="Filipino Cuisine">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Story</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Authentic Filipino Home Cooking</h3>
+                    <p>At Lutaya Filipino Kitchen, we bring the heart and soul of Filipino home cooking to you. Our passion for traditional flavors and family recipes creates an unforgettable experience that tastes just like home.
+                    Using time-honored techniques and the freshest ingredients, we prepare each dish with the same love and care that Filipino families have shared for generations. Every bite tells a story of our rich culinary heritage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Menu</h2>
+                <div class="divider"></div>
+                <p>Traditional recipes passed down through generations</p>
+            </div>
+
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="breakfast">Breakfast Meals</button>
+                <button class="category-btn" data-category="main">Main Courses</button>
+                <button class="category-btn" data-category="pancit">Pancit</button>
+                <button class="category-btn" data-category="desserts">Desserts</button>
+            </div>
+
+            <div class="menu-category active" id="breakfast">
+                <h3>Breakfast Meals</h3>
+                <div class="menu-grid">
+                 
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\tapsilog.webp" alt="Tapsilog">
+                        </div>
+                        <div class="item-content">
+                            <h4>Tapsilog</h4>
+                            <p>A Filipino breakfast plate of tapa, garlic fried rice, and fried egg</p>
+                            <div class="item-footer">
+                                <span class="price">₱80</span>
+                                <button class="btn-add" data-id="1" data-name="Tapsilog" data-price="80">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\longsilog.webp" alt="Longsilog">
+                        </div>
+                        <div class="item-content">
+                            <h4>Longsilog</h4>
+                            <p>A classic Filipino breakfast of longganisa, garlic fried rice, and fried egg</p>
+                            <div class="item-footer">
+                                <span class="price">₱75</span>
+                                <button class="btn-add" data-id="2" data-name="Longsilog" data-price="75">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\tocilog.webp">
+                        </div>
+                        <div class="item-content">
+                            <h4>Tocilog</h4>
+                            <p>A popular Filipino breakfast of tocino, garlic fried rice, and fried egg.</p>
+                            <div class="item-footer">
+                                <span class="price">₱75</span>
+                                <button class="btn-add" data-id="3" data-name="Tocilog" data-price="75">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\bangsilog.webp" alt="Bangsilog">
+                        </div>
+                        <div class="item-content">
+                            <h4>Bangsilog</h4>
+                            <p>A popular Filipino breakfast of fried bangus, garlic fried rice, and fried egg</p>
+                            <div class="item-footer">
+                                <span class="price">₱90</span>
+                                <button class="btn-add" data-id="4" data-name="Bangsilog" data-price="90">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\hotsilog.webp" alt="Hotsilog">
+                        </div>
+                        <div class="item-content">
+                            <h4>Hotsilog</h4>
+                            <p>A traditional Filipino dish of garlic fried rice, fried eggs, and hot dogs</p>
+                            <div class="item-footer">
+                                <span class="price">₱65</span>
+                                <button class="btn-add" data-id="5" data-name="Hotsilog" data-price="65">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\daingsilog.webp" alt="Daingsilog">
+                        </div>
+                        <div class="item-content">
+                            <h4>Daingsilog</h4>
+                            <p>A popular Filipino breakfast of daing na isda, garlic fried rice, and fried egg</p>
+                            <div class="item-footer">
+                                <span class="price">₱75</span>
+                                <button class="btn-add" data-id="6" data-name="Daingsilog" data-price="75">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category" id="main">
+                <h3>Main Courses</h3>
+                <div class="menu-grid">
+                   
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\adobo.webp" alt="Pork Adobo">
+                        </div>
+                        <div class="item-content">
+                            <h4>Pork Adobo</h4>
+                            <p>The classic Filipino stew, slow-cooked in soy sauce, vinegar, garlic, and black pepper</p>
+                            <div class="item-footer">
+                                <span class="price">₱130</span>
+                                <button class="btn-add" data-id="7" data-name="Pork Adobo" data-price="130">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\kare-kare.webp" alt="Kare-kare">
+                        </div>
+                        <div class="item-content">
+                            <h4>Kare-kare</h4>
+                            <p>A savory Filipino stew with a rich, nutty flavor, traditionally served with a side of salty shrimp paste</p>
+                            <div class="item-footer">
+                                <span class="price">₱150</span>
+                                <button class="btn-add" data-id="8" data-name="Kare-kare" data-price="150">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\lechon.webp" alt="Lechon Kawali">
+                        </div>
+                        <div class="item-content">
+                            <h4>Lechon Kawali</h4>
+                            <p>Deep-fried pork belly, crispy outside and tender inside, with lechon sauce</p>
+                            <div class="item-footer">
+                                <span class="price">₱170</span>
+                                <button class="btn-add" data-id="9" data-name="Crispy Lechon Kawali" data-price="170">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\liempo.webp" alt="Liempo">
+                        </div>
+                        <div class="item-content">
+                            <h4>Liempo</h4>
+                            <p>Succulent grilled pork belly, perfectly glazed and served with rice</p>
+                            <div class="item-footer">
+                                <span class="price">₱120</span>
+                                <button class="btn-add" data-id="10" data-name="Pan Grilled Liempo" data-price="120">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\skewers.webp" alt="Chicken Skewers">
+                        </div>
+                        <div class="item-content">
+                            <h4>Chicken Skewers</h4>
+                            <p>Savory, juicy grilled chicken, served with garlic rice and a tangy dipping sauce</p>
+                            <div class="item-footer">
+                                <span class="price">₱110</span>
+                                <button class="btn-add" data-id="11" data-name="Chicken Skewers" data-price="110">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\bicol.webp" alt="Bicol Express">
+                        </div>
+                        <div class="item-content">
+                            <h4>Bicol Express</h4>
+                            <p>Creamy Filipino stew of meat and spicy, flavorful sauce</p>
+                            <div class="item-footer">
+                                <span class="price">₱130</span>
+                                <button class="btn-add" data-id="12" data-name="Bicol Express" data-price="130">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\bulalo.webp" alt="Bulalo">
+                        </div>
+                        <div class="item-content">
+                            <h4>Bulalo</h4>
+                            <p>A light, savory Filipino soup made from slow-cooked beef shanks and marrow bone</p>
+                            <div class="item-footer">
+                                <span class="price">₱130</span>
+                                <button class="btn-add" data-id="13" data-name="Bulalo" data-price="130">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\kaldereta.webp" alt="Kaldereta">
+                        </div>
+                        <div class="item-content">
+                            <h4>Kaldereta</h4>
+                            <p> Filipino stew in a rich tomato and liver sauce, loaded with meat and vegetables</p>
+                            <div class="item-footer">
+                                <span class="price">₱130</span>
+                                <button class="btn-add" data-id="14" data-name="Kaldereta" data-price="130">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\sisig.webp" alt="Sisig">
+                        </div>
+                        <div class="item-content">
+                            <h4>Sisig</h4>
+                            <p>A sizzling, crispy, and tangy Filipino pork dish</p>
+                            <div class="item-footer">
+                                <span class="price">₱110</span>
+                                <button class="btn-add" data-id="15" data-name="Sisig" data-price="110">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\laing.webp" alt="Laing">
+                        </div>
+                        <div class="item-content">
+                            <h4>Laing</h4>
+                            <p>Filipino dish of dried taro leaves cooked in coconut milk, originating from Bicol</p>
+                            <div class="item-footer">
+                                <span class="price">₱100</span>
+                                <button class="btn-add" data-id="16" data-name="Laing" data-price="100">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\pinakbet.webp" alt="Pinakbet">
+                        </div>
+                        <div class="item-content">
+                            <h4>Pinakbet</h4>
+                            <p>Filipino vegetable dish with crispy pork belly, inspired by the Ilocano version</p>
+                            <div class="item-footer">
+                                <span class="price">₱130</span>
+                                <button class="btn-add" data-id="17" data-name="Pinakbet" data-price="130">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\sinigang.webp" alt="Sinigang">
+                        </div>
+                        <div class="item-content">
+                            <h4>Sinigang</h4>
+                            <p>Classic Filipino soup characterized by its sour and savory medley of flavors</p>
+                            <div class="item-footer">
+                                <span class="price">₱130</span>
+                                <button class="btn-add" data-id="18" data-name="Dinuguan" data-price="130">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\dinuguan.webp" alt="Dinuguan">
+                        </div>
+                        <div class="item-content">
+                            <h4>Dinuguan</h4>
+                            <p>Savory Filipino stew of pork, pig's blood, and chili, traditionally served with rice or puto</p>
+                            <div class="item-footer">
+                                <span class="price">₱130</span>
+                                <button class="btn-add" data-id="19" data-name="Dinuguan" data-price="130">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category" id="pancit">
+                <h3>Pancit</h3>
+                <div class="menu-grid">
+               
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\canton.webp" alt="Pancit Canton">
+                        </div>
+                        <div class="item-content">
+                            <h4>Pancit Canton</h4>
+                            <p>Filipino stir-fried noodle dish known for its colorful ingredients and rich flavor</p>
+                            <div class="item-footer">
+                                <span class="price">₱200</span>
+                                <button class="btn-add" data-id="20" data-name="Pancit Canton" data-price="200">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\malabon.webp" alt="Pancit Malabon">
+                        </div>
+                        <div class="item-content">
+                            <h4>Pancit Malabon</h4>
+                            <p>seafood-rich noodle dish from Malabon, known for its thick noodles and flavorful toppings like shrimp, squid, and smoked fish</p>
+                            <div class="item-footer">
+                                <span class="price">₱200</span>
+                                <button class="btn-add" data-id="21" data-name="Pancit Malabon" data-price="200">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\palabok.webp" alt="Palabok">
+                        </div>
+                        <div class="item-content">
+                            <h4>Palabok</h4>
+                            <p>Filipino noodle dish with shrimp sauce and savory toppings like shrimp, pork, and chicharon</p>
+                            <div class="item-footer">
+                                <span class="price">₱250</span>
+                                <button class="btn-add" data-id="22" data-name="Palabok" data-price="250">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\sotanghon.webp" alt="Sotanghon Guisado">
+                        </div>
+                        <div class="item-content">
+                            <h4>Sotanghon Guisado</h4>
+                            <p>Filipino sautéed noodle dish made with cellophane noodles</p>
+                            <div class="item-footer">
+                                <span class="price">₱180</span>
+                                <button class="btn-add" data-id="23" data-name="Sotanghon Guisado" data-price="180">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\habhab.webp" alt="Pancit Habhab">
+                        </div>
+                        <div class="item-content">
+                            <h4>Pancit Habhab</h4>
+                            <p>Lucban noodle dish with pork, shrimp, and vegetables, served with vinegar</p>
+                            <div class="item-footer">
+                                <span class="price">₱180</span>
+                                <button class="btn-add" data-id="24" data-name="Pancit Habhab" data-price="180">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\bihon.webp" alt="Pancit Habhab">
+                        </div>
+                        <div class="item-content">
+                            <h4>Pancit Bihon</h4>
+                            <p>Filipino classic stir-fry dish combines flavors of pork and chicken</p>
+                            <div class="item-footer">
+                                <span class="price">₱180</span>
+                                <button class="btn-add" data-id="25" data-name="Pancit Habhab" data-price="180">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category" id="desserts">
+                <h3>Desserts</h3>
+                <div class="menu-grid">
+            
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\halo-halo.webp" alt="Halo-Halo">
+                        </div>
+                        <div class="item-content">
+                            <h4>Halo-Halo</h4>
+                            <p>The ultimate Filipino shaved ice dessert with leche flan, sweet beans, and ube ice cream</p>
+                            <div class="item-footer">
+                                <span class="price">₱100</span>
+                                <button class="btn-add" data-id="26" data-name="Halo-Halo" data-price="100">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\leche-flan.webp" alt="Leche Flan">
+                        </div>
+                        <div class="item-content">
+                            <h4>Leche Flan</h4>
+                            <p>A rich, caramel-topped custard made with egg yolks and condensed milk</p>
+                            <div class="item-footer">
+                                <span class="price">₱90</span>
+                                <button class="btn-add" data-id="27" data-name="Leche Flan" data-price="90">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\ube.webp" alt="Ube Halaya">
+                        </div>
+                        <div class="item-content">
+                            <h4>Ube Halaya</h4>
+                            <p>Creamy Filipino dessert made from purple yam and coconut milk</p>
+                            <div class="item-footer">
+                                <span class="price">₱100</span>
+                                <button class="btn-add" data-id="28" data-name="Ube Halaya" data-price="100">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\pichi-pichi.webp" alt="Pichi-pichi">
+                        </div>
+                        <div class="item-content">
+                            <h4>Pichi-pichi</h4>
+                            <p>Traditional Filipino dessert or snack made from steamed grated cassava, sugar, and water</p>
+                            <div class="item-footer">
+                                <span class="price">₱80</span>
+                                <button class="btn-add" data-id="29" data-name="Pichi-pichi" data-price="80">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\maja.webp" alt="Maja Blanca">
+                        </div>
+                        <div class="item-content">
+                            <h4>Maja Blanca</h4>
+                            <p>Filipino dessert made from coconut milk, cornstarch, and sugar</p>
+                            <div class="item-footer">
+                                <span class="price">₱100</span>
+                                <button class="btn-add" data-id="30" data-name="Maja Blanca" data-price="100">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <img src="images\sinukmani.webp" alt="Sinukmani">
+                        </div>
+                        <div class="item-content">
+                            <h4>Sinukmani</h4>
+                            <p>Filipino rice cake made from glutinous rice cooked with coconut milk and brown sugar</p>
+                            <div class="item-footer">
+                                <span class="price">₱100</span>
+                                <button class="btn-add" data-id="31" data-name="Sinukmani" data-price="100">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cart" class="cart">
+        <div class="container">
+            <div class="section-header">
+                <h2>Your Order</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="cart-content">
+                <div class="cart-items">
+                    <div class="empty-cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <h3>Your cart is empty</h3>
+                        <p>Add some delicious Filipino food to get started!</p>
+                    </div>
+                </div>
+                <div class="cart-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-details">
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span class="subtotal">₱0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Delivery Fee</span>
+                            <span class="delivery-fee">₱50</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total</span>
+                            <span class="total-price">₱0</span>
+                        </div>
+                    </div>
+                    <button class="btn-checkout" disabled>Proceed to Checkout</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <div class="divider"></div>
+                <p>Get in touch with us for any questions or concerns</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Ilasan, Tayabas City</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>09123456789</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@lutayakitchen.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Monday - Friday: 9:00 AM - 5:00 PM<br>
+                            Saturday: 9:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="checkout-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Complete Your Order</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="checkout-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Delivery Address</label>
+                        <textarea id="address" rows="3" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="instructions">Special Instructions</label>
+                        <textarea id="instructions" rows="2" placeholder="Any special requests or delivery instructions..."></textarea>
+                    </div>
+                    <div class="payment-method">
+                        <h3>Payment Method</h3>
+                        <div class="payment-options">
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="cash" checked>
+                                <span>Cash on Delivery</span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="card">
+                                <span>Credit/Debit Card</span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="gcash">
+                                <span>GCash</span>
+                            </label>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-submit-order">Place Order</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="confirmation-modal">
+        <div class="modal-content confirmation">
+            <div class="confirmation-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Order Confirmed!</h2>
+            <p>Thank you for your order. We'll start preparing your food right away.</p>
+            <div class="order-details">
+                <p><strong>Order ID:</strong> <span id="order-id">LAS-12345</span></p>
+                <p><strong>Estimated Delivery:</strong> <span id="delivery-time">30-45 minutes</span></p>
+            </div>
+            <button class="btn-continue">Place Another Order</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Lutaya Filipino Kitchen</h3>
+                    <p>Authentic Filipino flavors served with heart</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Order Food</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Ilasan, Tayabas City</p>
+                    <p><i class="fas fa-phone"></i> 09123456789</p>
+                    <p><i class="fas fa-envelope"></i> hello@lutayakitchen.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Lutaya Filipino Kitchen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
